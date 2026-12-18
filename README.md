@@ -1,13 +1,13 @@
 # Galleria — A scuola di giustizia riparativa
 
-Slideshow fotografico (a tutto schermo) del percorso: laboratori 2025/2026, la mostra a Spazio Faber e gli incontri con Tim Chapman. **116 foto.**
+Slideshow fotografico (a tutto schermo) del percorso: laboratori 2025/2026, la mostra a Spazio Faber gli incontri con Tim Chapman e altri percorsi e incontri. **127 foto.**
 
 Funziona: frecce ‹ ›, tastiera (← →, spazio = autoplay, Esc), swipe su mobile, barra di avanzamento cliccabile, contatore, riproduzione automatica e pulsante QR.
 
 ## Contenuto della cartella
 - `index.html` — la pagina (autoconsistente)
-- `manifest.js` — l'elenco delle 116 immagini
-- `images/` — le foto ottimizzate per il web (001.jpg … 116.jpg)
+- `manifest.js` — l'elenco delle 127 immagini
+- `images/` — le foto ottimizzate per il web (001.jpg … 127.jpg)
 - `.nojekyll` — evita l'elaborazione Jekyll su GitHub Pages
 
 ## Pubblicare su GitHub Pages
